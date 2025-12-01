@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>JNANA MANTHANA - IT Department Technical Event</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="jnana.css">
+</head>
+
+<body>
+    <!-- Header with Navigation -->
+    
+    <header>
+        <div class="header-container">
+            <div class="logo">
+                <i class="fas fa-laptop-code"></i>
+                <h1>JNANA MANTHANA</h1>
+            </div>
+            <button class="mobile-menu-btn" id="mobileMenuBtn">
+                <i class="fas fa-bars"></i>
+            </button>
+            <nav id="mainNav">
+                <ul>
+                    <li><a href="#" class="active">Home</a></li>
+                    <li><a href="#events">Events</a></li>
+                    <li><a href="#schedule">Schedule</a></li>
+                    <li><a href="#contact">Register</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h2 style="font-family:Verdana, Geneva, Tahoma, sans-serif">IT Department <small>presents</small><br/>JNANA MANTHANA </h2>
+            <h1> </h1>
+            
+            <h1></h1>
+            <p>Join us for a day of innovation, competition, and knowledge sharing. Explore cutting-edge technologies and showcase your skills.</p>
+            <a href="#contact" class="cta-button">Register Now</a>
+        </div>
+    </section>
+    <div style="justify-items: center;"></div>
+    <!-- Events Section -->
+    <section class="container" id="events" >
+        <h2 class="section-title">Technical Events</h2>
+        <div class="decoration"></div>
+        
+        <div class="events-grid">
+            <!-- Event 1 -->
+            <div class="event-card">
+                <div class="event-header">
+                    <div class="event-icon">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <div class="event-title">Yuktikaran</div>
+                </div>
+                <div class="event-content">
+                    <div class="event-description">
+                      YUKTIKARAN – Turn Ideas Into Code
+A coding event where participants transform creative ideas into practical, working solutions through innovation and smart programming.
+                    </div>
+                    <div class="event-details">
+                        <div class="detail-item">
+                            <i class="fas fa-users"></i>
+                            <span>Team Size: 1-2 participants</span>
+                        </div>
+                        <div class="detail-item">
+                            <i class="fas fa-clock"></i>
+                            <span>Duration: 90 minutes</span>
+                        </div>
+                        <div class="detail-item">
+                            <i class="fas fa-trophy"></i>
+                            <span>Prizes worth ₹10,000</span>
+                        </div>
+                    </div>
+                    <button class="event-button" onclick="openModal('yuktikaran')">
+                        <i class="fas fa-info-circle"></i> More Details
+                    </button>
+                </div>
+            </div>
+
+            <!-- Event 2 -->
+            <div class="event-card">
+                <div class="event-header">
+                    <div class="event-icon">
+                        <i class="fas fa-puzzle-piece"></i>
+                    </div>
+                    <div class="event-title">Prahelika</div>
+                </div>
+                <div class="event-content">
+                    <div class="event-description">
+                        A fast-paced IQ challenge that tests your logic, reasoning, and problem-solving skills through tricky puzzles and brain-teasing questions.
+                    </div>
+                    <div class="event-details">
+                        <div class="detail-item">
+                            <i class="fas fa-users"></i>
+                            <span>Team Size: 2-3 participants</span>
+                        </div>
+                        <div class="detail-item">
+                            <i class="fas fa-clock"></i>
+                            <span>Duration: 60 minutes</span>
+                        </div>
+                        <div class="detail-item">
+                            <i class="fas fa-trophy"></i>
+                            <span>Prizes worth ₹8,000</span>
+                        </div>
+                    </div>
+                    <button class="event-button" onclick="openModal('prahelika')">
+                        <i class="fas fa-info-circle"></i> More Details
+                    </button>
+                </div>
+            </div>
+
+            <!-- Event 3 -->
+            <div class="event-card">
+                <div class="event-header">
+                    <div class="event-icon">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <div class="event-title">Sanketa Gopana</div>
+                </div>
+                <div class="event-content">
+                    <div class="event-description">
+                        A mystery-coding challenge where participants uncover hidden logic and decode concealed patterns to solve problems.
+                    </div>
+                    <div class="event-details">
+                        <div class="detail-item">
+                            <i class="fas fa-users"></i>
+                            <span>Team Size: 1-2 participants</span>
+                        </div>
+                        <div class="detail-item">
+                            <i class="fas fa-clock"></i>
+                            <span>Duration: 75 minutes</span>
+                        </div>
+                        <div class="detail-item">
+                            <i class="fas fa-trophy"></i>
+                            <span>Prizes worth ₹9,000</span>
+                        </div>
+                    </div>
+                    <button class="event-button" onclick="openModal('sanketagopana')">
+                        <i class="fas fa-info-circle"></i> More Details
+                    </button>
+                </div>
+            </div>
+
+            <!-- Event 4 -->
+            
+
+            <!-- Event 5 -->
+            <div class="event-card">
+                <div class="event-header">
+                    <div class="event-icon">
+                        <i class="fas fa-comments"></i>
+                    </div>
+                    <div class="event-title">Samvada</div>
+                </div>
+                <div class="event-content">
+                    <div class="event-description">
+                       A communication-based event where participants engage in meaningful dialogues to express ideas clearly and confidently.
+                    </div>
+                    <div class="event-details">
+                        <div class="detail-item">
+                            <i class="fas fa-users"></i>
+                            <span>Team Size: 2 participants</span>
+                        </div>
+                        <div class="detail-item">
+                            <i class="fas fa-clock"></i>
+                            <span>Duration: 45 minutes per round</span>
+                        </div>
+                        <div class="detail-item">
+                            <i class="fas fa-trophy"></i>
+                            <span>Prizes worth ₹7,000</span>
+                        </div>
+                    </div>
+                    <button class="event-button" onclick="openModal('samvada')">
+                        <i class="fas fa-info-circle"></i> More Details
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Schedule Section -->
+    <section class="container schedule-section" id="schedule">
+        <h2 class="section-title">Event Schedule</h2>
+        <div class="decoration"></div>
+        
+        <div class="schedule-container">
+            <div class="schedule-item">
+                <div class="schedule-time">9:00 AM - 9:30 AM</div>
+                <div class="schedule-event">
+                    <h3>Inauguration Ceremony</h3>
+                    <div class="schedule-location">Main Auditorium</div>
+                </div>
+            </div>
+            <div class="schedule-item">
+                <div class="schedule-time">9:45 AM - 11:15 AM</div>
+                <div class="schedule-event">
+                    <h3>Yuktikaran & Prahelika</h3>
+                    <div class="schedule-location">Lab 1 & Lab 2</div>
+                </div>
+            </div>
+            <div class="schedule-item">
+                <div class="schedule-time">11:30 AM - 1:00 PM</div>
+                <div class="schedule-event">
+                    <h3>Sanketa & Gopana</h3>
+                    <div class="schedule-location">Lab 3 & Conference Hall</div>
+                </div>
+            </div>
+            <div class="schedule-item">
+                <div class="schedule-time">1:00 PM - 2:00 PM</div>
+                <div class="schedule-event">
+                    <h3>Lunch Break</h3>
+                    <div class="schedule-location">Food Court</div>
+                </div>
+            </div>
+            <div class="schedule-item">
+                <div class="schedule-time">2:15 PM - 4:00 PM</div>
+                <div class="schedule-event">
+                    <h3>Samvada - Preliminary Rounds</h3>
+                    <div class="schedule-location">Seminar Hall</div>
+                </div>
+            </div>
+            <div class="schedule-item">
+                <div class="schedule-time">4:15 PM - 5:00 PM</div>
+                <div class="schedule-event">
+                    <h3>Samvada - Final Round</h3>
+                    <div class="schedule-location">Main Auditorium</div>
+                </div>
+            </div>
+            <div class="schedule-item">
+                <div class="schedule-time">5:15 PM - 6:00 PM</div>
+                <div class="schedule-event">
+                    <h3>Prize Distribution & Closing Ceremony</h3>
+                    <div class="schedule-location">Main Auditorium</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Footer -->
+    <footer id="contact">
+        <div class="footer-container">
+            <div class="footer-column">
+                <h3>JNANA MANTHANA</h3>
+                <p>IT Department Technical Event showcasing innovation, problem-solving, and technical expertise.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+            </div>
+            
+            <div class="footer-column">
+                <h3>Quick Links</h3>
+                <a href="#">Home</a>
+                <a href="#events">Events</a>
+                <a href="#schedule">Schedule</a>
+                <a href="#register">Register</a>
+            </div>
+            
+            <div class="footer-column">
+                <h3>Contact Info</h3>
+                <p><i class="fas fa-map-marker-alt"></i> IT Department, College Campus</p>
+                <p><i class="fas fa-phone"></i> +91 98765 43210</p>
+                <p><i class="fas fa-envelope"></i> jnanamanthana@college.edu</p>
+            </div>
+        </div>
+        
+        <div class="copyright">
+            &copy; 2023 JNANA MANTHANA - IT Department Technical Event. All rights reserved.
+        </div>
+    </footer>
+
+    <!-- Event Details Modal -->
+    <div class="modal" id="eventModal">
+        <div class="modal-content">
+            <button class="close-modal" onclick="closeModal()">&times;</button>
+            <h3 class="modal-title" id="modalEventTitle">Event Title</h3>
+            <div id="modalEventContent">
+                <!-- Content will be loaded by JavaScript -->
+            </div>
+        </div>
+    </div>
+
+    <script src="jnana.js"></script>
+</body>
+</html>
