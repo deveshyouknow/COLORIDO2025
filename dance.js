@@ -38,7 +38,7 @@ document.addEventListener("DOMContentLoaded", () => {
       {
         id: "classical-solo",
         day: 1,
-        name: "Classical Dance – Solo",
+        name: "NRITYANJALI SOLO (Classical – Solo)",
         tagline: "Showcase the grace and divinity of classical tradition!",
         description:
           "A stage for performers who live and breathe classical dance. Express stories through rhythm, expressions and rich heritage.",
@@ -93,7 +93,7 @@ document.addEventListener("DOMContentLoaded", () => {
       {
         id: "classical-group",
         day: 1,
-        name: "Classical Dance – Group",
+        name: "NRITYANJALI GROUP (Classical – Group)",
         tagline: "Synchrony, grace and rhythm — classical harmony in motion!",
         description:
           "A coordinated celebration of classical dance styles with expressive storytelling and formations.",
@@ -152,7 +152,7 @@ document.addEventListener("DOMContentLoaded", () => {
       {
         id: "folk-solo",
         day: 2,
-        name: "Folk Dance – Solo",
+        name: "RANG DE DESI (Folk – Solo)",
         tagline: "Express the spirit of India’s vibrant cultural heritage!",
         description:
           "Folk dance brings alive emotions, culture and regional beauty. A vibrant solo celebration of Indian traditions.",
@@ -186,7 +186,7 @@ document.addEventListener("DOMContentLoaded", () => {
       {
         id: "folk-group",
         day: 2,
-        name: "Folk Dance – Group",
+        name: "RANG DE DESI (Folk – Group)",
         tagline: "Come alive with rich, energetic folk rhythms!",
         description:
           "An expressive group folk category blending culture, colours and powerful traditional storytelling.",
@@ -220,7 +220,7 @@ document.addEventListener("DOMContentLoaded", () => {
       {
         id: "western-solo",
         day: 2,
-        name: "Western Dance – Solo",
+        name: "ROCK'N' ROLL SOLO(Western – Solo)",
         tagline: "Unleash your freestyle energy and attitude!",
         description:
           "A modern platform for freestyle, hip-hop, contemporary and western dance forms — full of energy and creativity.",
@@ -253,7 +253,7 @@ document.addEventListener("DOMContentLoaded", () => {
       {
         id: "western-group",
         day: 2,
-        name: "Western Dance – Group",
+        name: "ROCK'N' ROLL GROUP (Western – Group)",
         tagline: "Synchronize creativity and bold western expressions!",
         description:
           "Group western dance filled with high-energy, fusion styles and outstanding stage presence.",

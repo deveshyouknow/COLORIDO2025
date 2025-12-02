@@ -2418,12 +2418,13 @@ tbody tr:hover {
 .events-modal-card img {
   width: 100%;
   height: auto;
-  max-height: 250px;
+  max-height: 550px;
   object-fit: contain;
   display: block;
   background-color: #000;
   flex-shrink: 0;
 }
+
 
 .events-modal-card-overlay {
   position: relative;
@@ -2581,6 +2582,15 @@ tbody tr:hover {
   animation: funkyShine 1.5s infinite ease-in-out;
   pointer-events: none;
   transform: skewX(10deg);
+}
+.events-modal-card img {
+  width: 100%;
+  height: auto;
+  max-height: 550px;
+  object-fit: contain;
+  display: block;
+  background-color: #000;
+  flex-shrink: 0;
 }
 }
 
